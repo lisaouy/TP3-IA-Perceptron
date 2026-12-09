@@ -28,3 +28,12 @@ def afficher_motifs():
     plt.show()
 
 afficher_motifs()
+
+THETA = 1.0
+
+def heaviside(v):
+    return (v >= 0).astype(int)
+
+def propagation(W, x):
+    return heaviside(W @ x - THETA)
+
